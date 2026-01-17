@@ -18,7 +18,7 @@ GEMM is the foundation of many linear algebra libraries (BLAS), deep learning fr
 
 ## Learning Path
 
-### ✅ Phase 1: Naive Implementation (Current)
+### Phase 1: Naive Implementation (Current)
 
 **File:** `naiveGEMM.cu`
 
@@ -41,7 +41,7 @@ This is the most basic implementation - a starting point to understand the funda
 - No loop unrolling or other optimizations
 - Not suitable for production use
 
-### 🎯 Future Phases (Coming Soon)
+### Future Phases (Coming Soon)
 
 - **Phase 2:** Shared Memory Tiling - Use shared memory to cache tile data
 - **Phase 3:** Memory Coalescing - Optimize memory access patterns
@@ -117,11 +117,11 @@ This journey is inspired by and learning from:
 ## Goals
 
 Through this repository, I aim to:
-1. ✅ Understand the basics of CUDA kernel programming
-2. 🎯 Learn GPU memory hierarchies (global, shared, register)
-3. 🎯 Master optimization techniques for compute-bound kernels
-4. 🎯 Achieve performance comparable to optimized libraries
-5. 🎯 Document the learning process for future reference
+1. Understand the basics of CUDA kernel programming
+2. Learn GPU memory hierarchies (global, shared, register)
+3. Master optimization techniques for compute-bound kernels
+4. Achieve performance comparable to optimized libraries
+5. Document the learning process for future reference
 
 ---
 
